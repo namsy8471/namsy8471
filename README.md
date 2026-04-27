@@ -1,4 +1,4 @@
-# Siyoung Nam | C++ Engine / Core Systems / Rendering Pipeline
+# Github Overview
 
 C++ 기반 엔진 코어 시스템, 렌더링 파이프라인, 성능 최적화에 관심이 있습니다.  
 Software Renderer, OpenGL Compute Shader, DirectX11, Unity URP 기반 프로젝트를 진행했습니다.
